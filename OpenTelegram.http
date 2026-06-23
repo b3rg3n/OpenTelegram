@@ -1,0 +1,6 @@
+@OpenTelegram_HostAddress = http://localhost:5119
+
+GET {{OpenTelegram_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
